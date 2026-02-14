@@ -1,0 +1,95 @@
+python:
+ variable , data types , user input , typecasting
+
+operators : arithmetic , logical , relational , bitwise
+
+conditional statements : if elif , else
+     break , continue , pass
+
+data types : 
+   primitive data types : int , float , Boolean 
+   sequence data type : string , list , tuple
+   unordered data type : set , dictionary
+
+
+loops : 
+   for loop , while loop , for each loop
+ l1=[10,20,30]
+
+for item in l1:
+    print(item) 
+
+
+function :
+   built in    : len , min , max , ....
+   user define : `custom function
+        return : termination of the function + return the value 
+        positional argument , kwargs , default arguments 
+
+file handling : r ,w , a , rb,wb ,ab
+
+exceptional handling :
+    handle the run time error
+    types of error : list out index error , zero division error , file not foumd     error  , type error , key error
+    
+  module not found error
+
+
+OOP : object oriented programming 
+    class 
+    object 
+    methods 
+    attribute 
+
+polymerphim :
+inheritance  
+    
+
+################################ Data Science Syallabus ##########################
+
+library :      
+      --> numpy (numerical Python ) : 5 class 
+      numerical problem solve 
+        --> linear algebra : matrix operation , eighen value , eighen vector 
+        --> statistics : mean , std , var , mode , correlation , .....
+        --> probbaility : bionomial distrubition , possion distribution , ...
+        
+      array : data type : similar data type 
+            : mutable data type
+            : 1d , 2d (row and column )  , 3d ,.... , 100d  
+             
+      
+      --> pandas : pandas analysis  : 1 week 
+          --> efficient import export of datasets 
+              : csv , excel , tsv , database ,json
+
+          --> data cleaning : string method : replace , strip , concat , ...
+          --> data analysis : 
+          --> data transformation : 
+         
+
+      --> matplotlib : data visualize : 2 -3 
+           --> barplot , line plot , pie chart , scatter plot 
+           --> fig size , axis , photo  
+
+
+
+      --> seaborn : advance data visualization 
+          --> heatmap , data distribution : kde plot , histogram ,
+          --> rugplot , swarm plot 
+
+
+
+      --> web scraping :selenium (3,4)
+           --> collect the data from the different source
+
+
+      --> database (rbdms) :( 1 week )
+            --> MySQL , postrgre sql , oracke , MySQL server   
+            
+      --> algorithms :
+           unsuoervised , suoervised , clustering 
+  
+----> data scientist (2 years ) :
+     
+
